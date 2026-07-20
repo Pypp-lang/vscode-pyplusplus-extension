@@ -140,5 +140,14 @@
         "$${1:MACRO_NAME}[${2:args}];"
         ],
         "description": "Macro call"
+    },
+    "When hook": {
+        "prefix": "when",
+        "body": [
+        "when ${1:var} (${2:value}) {",
+        "\treturn ${0:pass};",
+        "}"
+        ],
+        "description": "When hook"
     }
 }
