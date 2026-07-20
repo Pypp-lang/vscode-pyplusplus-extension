@@ -4,6 +4,10 @@
   "description": "A Visual Studio Code extension for the Py++ programming language, providing syntax highlighting, code snippets, and other features to enhance the development experience.",
   "version": "0.1.0",
   "publisher": "Animemchik",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pypp-lang/vscode-pyplusplus-extension.git"
+  },
   "engines": {
     "vscode": "^1.80.0"
   },
