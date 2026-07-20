@@ -1,0 +1,36 @@
+{
+  "name": "vscode-pyplusplus-extension",
+  "displayName": "Py++ Extension",
+  "description": "A Visual Studio Code extension for the Py++ programming language, providing syntax highlighting, code snippets, and other features to enhance the development experience.",
+  "version": "0.1.0",
+  "publisher": "Animemchik",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "pyplusplus",
+        "aliases": ["Py++", "pyplusplus"],
+        "extensions": [".pypp"],
+        "configuration": "language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "pyplusplus",
+        "scopeName": "source.pyplusplus",
+        "path": "./syntaxes/pyplusplus.tmLanguage.json"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "pyplusplus",
+        "path": "./snippets/snippets.json"
+      }
+    ]
+  }
+}

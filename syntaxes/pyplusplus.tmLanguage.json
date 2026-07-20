@@ -1,0 +1,83 @@
+{
+  "scopeName": "source.pyplusplus",
+  "patterns": [
+    {
+      "name": "comment.block.pyplusplus",
+      "begin": "#\\*",
+      "end": "\\*#",
+      "patterns": [
+        {
+          "match": "[^\\*]+",
+          "name": "comment.block.pyplusplus"
+        }
+      ]
+    },
+    {
+      "name": "comment.line.double-pound.pyplusplus",
+      "match": "##.*$"
+    },
+    {
+      "name": "keyword.control.pyplusplus",
+      "match": "\\b(?:if|else|elif|while|for|in|is|not|and|or|func|when|macro|use|as|from|class|extends|return|pass|with|break|continue|match|case|yield|True|False|None|raise|assert|try|except|finally|del|global|nonlocal|async|await)\\b"
+    },
+    {
+      "name": "storage.type.pyplusplus",
+      "match": "\\b(?:Identifier|Expr|Stmt|Code|int|str|float|bool|list|dict|set|tuple)\\b"
+    },
+    {
+      "name": "entity.name.function.macro.pyplusplus",
+      "match": "\\bmacro\\s+([A-Za-z_]\\w*)",
+      "captures": {
+        "1": { "name": "entity.name.function.macro.pyplusplus" }
+      }
+    },
+    {
+      "name": "entity.name.function.pyplusplus",
+      "match": "\\bfunc\\s+([A-Za-z_]\\w*)",
+      "captures": {
+        "1": { "name": "entity.name.function.pyplusplus" }
+      }
+    },
+    {
+      "name": "entity.name.class.pyplusplus",
+      "match": "\\bclass\\s+([A-Za-z_]\\w*)",
+      "captures": {
+        "1": { "name": "entity.name.class.pyplusplus" }
+      }
+    },
+    {
+      "name": "constant.numeric.pyplusplus",
+      "match": "\\b0x[0-9A-Fa-f]+\\b|\\b[0-9]+(?:\\.[0-9]+)?\\b"
+    },
+    {
+      "name": "string.quoted.double.pyplusplus",
+      "begin": "(?i)(?:r|u|b|f|rb|br|fr|rf)?\"",
+      "end": "\"",
+      "patterns": [
+        { "name": "constant.character.escape.pyplusplus", "match": "\\\\." }
+      ]
+    },
+    {
+      "name": "string.quoted.single.pyplusplus",
+      "begin": "(?i)(?:r|u|b|f|rb|br|fr|rf)?'",
+      "end": "'",
+      "patterns": [
+        { "name": "constant.character.escape.pyplusplus", "match": "\\\\." }
+      ]
+    },
+    {
+      "name": "variable.other.macro.pyplusplus",
+      "match": "\\$[A-Za-z_]\\w*"
+    },
+    {
+      "name": "keyword.operator.pyplusplus",
+      "match": "==|!=|<=|>=|<<|>>|\\+\\+|--|\\+=|-=|\\*=|/=|%=|&=|\\|=|\\^=|->|&&|\\|\\||\\*\\*|//|\\+|-|\\*|/|%|<|>|=|&|\\||\\^|~|!|:"
+    },
+    {
+      "name": "punctuation.separator.pyplusplus",
+      "match": "[{}()\\[\\];.,:]"
+    }
+  ],
+  "repository": {},
+  "scopeName": "source.pyplusplus"
+}

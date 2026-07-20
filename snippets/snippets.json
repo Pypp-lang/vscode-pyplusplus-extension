@@ -1,0 +1,144 @@
+{
+    "If Statement": {
+        "prefix": "if",
+        "body": [
+        "if (${1:condition}) {",
+        "\t${0:pass}",
+        "}"
+        ],
+        "description": "If statement"
+    },
+    "If Else Statement": {
+        "prefix": "if-else",
+        "body": [
+        "if (${1:condition}) {",
+        "\t${0:pass}",
+        "} else {",
+        "\t${0:pass}",
+        "}"
+        ],
+        "description": "If else statement"
+    },
+    "If Elif Else Statement": {
+        "prefix": "if-elif-else",
+        "body": [
+        "if (${1:condition}) {",
+        "\t${0:pass}",
+        "} elif (${2:condition}) {",
+        "\t${0:pass}",
+        "} else {",
+        "\t${0:pass}",
+        "}"
+        ],
+        "description": "If elif else statement"
+    },
+    "For Loop": {
+        "prefix": "for",
+        "body": [
+        "for (${1:i} in ${2:iterable}) {",
+        "\t${0:pass}",
+        "}"
+        ],
+        "description": "For loop"
+    },
+    "For range loop": {
+        "prefix": "for-range",
+        "body": [
+        "for (${1:i} in range(${2:count})) {",
+        "\t${0:pass}",
+        "}"
+        ],
+        "description": "For loop with range"
+    },
+    "While Loop": {
+        "prefix": "while",
+        "body": [
+        "while (${1:condition}) {",
+        "\t${0:pass}",
+        "}"
+        ],
+        "description": "While loop"
+    },
+    "Function Definition": {
+        "prefix": "func",
+        "body": [
+        "func ${1:function_name}(${2:args}) -> ${3:return_type} {",
+        "\t${0:pass}",
+        "}"
+        ],
+        "description": "Function definition"
+    },
+    "Class Definition": {
+        "prefix": "class",
+        "body": [
+        "class ${1:ClassName} {",
+        "\t${0:pass}",
+        "}"
+        ],
+        "description": "Class definition"
+    },
+    "Class with Inheritance": {
+        "prefix": "class",
+        "body": [
+        "class ${1:ClassName} extends ${2:BaseClass} {",
+        "\t${0:pass}",
+        "}"
+        ],
+        "description": "Class definition with inheritance"
+    },
+    "Try Except Block": {
+        "prefix": "try",
+        "body": [
+        "try {",
+        "\t${0:pass}",
+        "} except ${1:ExceptionType} as ${2:e} {",
+        "\t${0:pass}",
+        "}"
+        ],
+        "description": "Try except block"
+    },
+    "Use Statement": {
+        "prefix": "use",
+        "body": [
+        "use ${1:module_name};"
+        ],
+        "description": "Use statement"
+    },
+    "Use As Statement": {
+        "prefix": "use-as",
+        "body": [
+        "use ${1:module_name} as ${2:alias};"
+        ],
+        "description": "Use statement with alias"
+    },
+    "From Use Statement": {
+        "prefix": "from",
+        "body": [
+        "from ${1:module_name} use ${2:object_name};"
+        ],
+        "description": "From use statement"
+    },
+    "From Use As Statement": {
+        "prefix": "from-as",
+        "body": [
+        "from ${1:module_name} use ${2:object_name} as ${3:alias};"
+        ],
+        "description": "From use statement with alias"
+    },
+    "Macro Definition": {
+        "prefix": "macro",
+        "body": [
+        "macro ${1:MACRO_NAME}[${2:args}] {",
+        "\t${0:pass}",
+        "}"
+        ],
+        "description": "Macro definition"
+    },
+    "Macro Call": {
+        "prefix": "macro-call",
+        "body": [
+        "$${1:MACRO_NAME}[${2:args}];"
+        ],
+        "description": "Macro call"
+    }
+}
